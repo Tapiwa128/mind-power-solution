@@ -44,7 +44,7 @@ const Income = ({ data, setData }) => {
         amount: parseFloat(form.amount)
       };
       await incomeAPI.create(payload);
-      setForm({ date: "", vehicle: "", amount: "" });
+    setForm({ date: "", vehicle: "", amount: "" });
       await loadIncomes();
     } catch (err) {
       console.error("Failed to create income:", err);

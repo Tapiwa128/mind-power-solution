@@ -47,7 +47,7 @@ const Fleet = ({ data, setData }) => {
         status: form.status
       };
       await vehicleAPI.create(payload);
-      setForm({ name: "", plate: "", mileage: "", status: "Active" });
+    setForm({ name: "", plate: "", mileage: "", status: "Active" });
       await loadVehicles();
     } catch (err) {
       console.error("Failed to create vehicle:", err);
